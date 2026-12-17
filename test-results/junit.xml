@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="56" failures="0" errors="0" time="0.09008722">
+    <testsuite name="src/engine/engine.test.ts" timestamp="2026-12-16T22:48:18.802Z" hostname="(none)" tests="56" failures="0" errors="0" skipped="0" time="0.09008722">
+        <testcase classname="src/engine/engine.test.ts" name="deterministic PRNG and fresh seeds &gt; mulberry32 repeats for the same seed and diverges for others" time="0.001784694">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="deterministic PRNG and fresh seeds &gt; stable hashes, short daily labels, and UTC dates" time="0.000400395">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="deterministic PRNG and fresh seeds &gt; every fresh field draws a short, distinct, unambiguous seed code" time="0.003849529">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="deterministic PRNG and fresh seeds &gt; seed labels normalize to safe deterministic strings" time="0.000294302">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="board generation &gt; verified logic boards are deterministic from seed + first click" time="0.004377648">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="board generation &gt; the same seed around a different first click produces a different field" time="0.00115102">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="board generation &gt; presets are balanced: Easy 10×8/10, Medium 18×14/40, Hard 24×20/99" time="0.000419968">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="board generation &gt; the organic opening is a seeded 4–8 step walk of visited cells plus all eight neighbors" time="0.012172837">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="board generation &gt; all presets verify from the opening and keep the whole organic opening mine-free" time="0.012852245">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="board generation &gt; corner and edge first clicks still grow a wide organic clearing" time="0.001738876">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="board generation &gt; the walk is capped on dense fields so the candidate pool always covers the mine count" time="0.001055144">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="board generation &gt; mines are placed uniformly outside the protected opening (unbiased Fisher–Yates)" time="0.035203667">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="board generation &gt; purist RNG is deterministic, opens safely, and is not marked verified" time="0.000275917">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="board generation &gt; different seeds produce different layouts" time="0.000251029">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="board generation &gt; custom density is clamped so a 3×3 opening always remains" time="0.000168166">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="board generation &gt; the daily board is identical for everyone on the same UTC date and opening" time="0.000956741">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="no-guess solver and explainable hints &gt; the solver clears a verified field using only forced moves" time="0.000343247">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="no-guess solver and explainable hints &gt; hints highlight cells and explain only valid frontier deductions" time="0.00050307">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="no-guess solver and explainable hints &gt; a hint never reads hidden mines: it works from a modified visible state" time="0.00022499">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="no-guess solver and explainable hints &gt; hint reports none when flags contradict a visible clue" time="0.000216241">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="3BV benchmark &gt; 3x3 with a corner mine is one opening and no isolated numbers" time="0.000094242">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="3BV benchmark &gt; 3x3 with a center mine has no zero opening and eight isolated numbers" time="0.00005977">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="3BV benchmark &gt; generated boards carry a 3BV value at least equal to their zero openings" time="0.000130399">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="reveal, flag, and chord rules &gt; first move reveals a cascade and counts as one action" time="0.000234851">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="reveal, flag, and chord rules &gt; revealing a mine detonates and flags never reveal cells" time="0.000205663">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="reveal, flag, and chord rules &gt; reveals never place, alter, or remove flags — even when the field is cleared" time="0.000750408">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="reveal, flag, and chord rules &gt; chord requires a satisfied revealed number, then opens unflagged neighbors" time="0.000596077">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="reveal, flag, and chord rules &gt; chording a flag count with an unflagged mine detonates" time="0.000242821">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="8-directional flood fill reveal &gt; a lone zero cell opens all eight neighbors, including diagonals, and stops at numbers" time="0.000669848">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="8-directional flood fill reveal &gt; zero cells keep expanding through orthogonal and diagonal zero neighbors to the numbered perimeter" time="0.00022366">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="8-directional flood fill reveal &gt; a numbered cell reveals only itself and never cascades" time="0.000091156">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="8-directional flood fill reveal &gt; revealing an already-revealed cell is a no-op for the flood fill" time="0.000219559">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="statistics and daily streaks &gt; wins and losses update global and per-mode records" time="0.000305349">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="statistics and daily streaks &gt; daily streak counts consecutive won UTC days and tolerates today being open" time="0.000297801">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="statistics and daily streaks &gt; only the best solved time for a daily date is kept" time="0.000108343">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="persistence and JSON backup &gt; envelope round-trips stats, preferences, and the active field" time="0.001116347">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="persistence and JSON backup &gt; an empty fresh field with a new seed round-trips as idle" time="0.000843471">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="persistence and JSON backup &gt; Beginner fields round-trip with their 10×8 configuration" time="0.00063712">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="persistence and JSON backup &gt; unknown modes and pinned-entry ready states are discarded" time="0.000448595">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="persistence and JSON backup &gt; stats for every mode, including Beginner, survive a backup round-trip" time="0.000225634">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="persistence and JSON backup &gt; malformed, wrong-version, and empty backups are rejected" time="0.000125816">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="persistence and JSON backup &gt; restoring while hidden starts the timer paused" time="0.000304843">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="URL boot and sharing &gt; expert seed URL boots the preset, seed, and engine without a pinned opening" time="0.000273678">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="URL boot and sharing &gt; beginner seed URL boots the 10×8 preset and preserves RNG + pinned opening" time="0.000185797">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="URL boot and sharing &gt; intermediate and expert seed URLs boot the rebalanced presets" time="0.000118528">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="URL boot and sharing &gt; unknown URL modes fall back to Intermediate" time="0.000092614">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="URL boot and sharing &gt; a mode-only link boots that mode with a fresh random seed and no pinned opening" time="0.000222186">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="URL boot and sharing &gt; custom dimensions clamp, and out-of-range pinned openings are ignored" time="0.000112503">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="URL boot and sharing &gt; daily boot uses the UTC date seed and never pins a first click" time="0.000087169">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="URL boot and sharing &gt; no spec returns null, and generated links round-trip" time="0.000177716">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="URL boot and sharing &gt; unopened fields share without f=, and daily links share date-free" time="0.000122309">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="telemetry and share card &gt; initial replay frame is a live playing frame with no pinned entry" time="0.000070123">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="telemetry and share card &gt; clock and rate formatting stay tabular and stable" time="0.000115047">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="telemetry and share card &gt; share card is compact monospace text with mode, seed, metrics, and ASCII badge" time="0.000281997">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="telemetry and share card &gt; lost card uses the detonation wording and purist engine label" time="0.000103233">
+        </testcase>
+        <testcase classname="src/engine/engine.test.ts" name="telemetry and share card &gt; unverified logic fallback is labelled in the card" time="0.000062883">
+        </testcase>
+    </testsuite>
+</testsuites>
